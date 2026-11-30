@@ -1,49 +1,9 @@
 [
   {
-    "code": "U16 207",
-    "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
-    "day": "2026-11-24",
-    "start": "2026-11-24 17:25:00",
-    "home": "Székelyföldi Jégkorong Akadémia",
-    "away": "DEAC JA",
-    "venue": "Debrecen, 2. pálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
-    "code": "MINI 153",
-    "competition": "Mini Bajnokság – Mini C – Alapszakasz",
-    "day": "2026-11-28",
-    "start": "2026-11-28 12:00:00",
-    "home": "Debreceni Hoki Klub",
-    "away": "Torna",
-    "venue": "Debrecen, Centerpálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
-    "code": "U16 196",
-    "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
-    "day": "2026-11-29",
-    "start": null,
-    "home": "DEAC JA",
-    "away": "Újpesti Jégkorong Akadémia",
-    "venue": "Debrecen, 2. pálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
-    "code": "U19 118",
-    "competition": "U-19 Bajnokság – U-19 B – Középszakasz",
-    "day": "2026-11-29",
-    "start": "2026-11-29 14:45:00",
-    "home": "DEAC JA",
-    "away": "HKB",
-    "venue": "Debrecen, 2. pálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
     "code": "U14 226",
     "competition": "U-14 A – Középszakasz-A1",
     "day": "2026-12-05",
-    "start": null,
+    "start": "2026-12-05 12:20:00",
     "home": "Debreceni Hoki Klub",
     "away": "Vasas SC A",
     "venue": "Debrecen, 2. pálya",
@@ -53,10 +13,10 @@
     "code": "U12 223",
     "competition": "U-12 A – Mérkőzés-2. forduló-Kelet",
     "day": "2026-12-06",
-    "start": null,
+    "start": "2026-12-06 11:55:00",
     "home": "Debreceni Hoki Klub",
     "away": "HKB Vikings",
-    "venue": "Debrecen, 2. pálya",
+    "venue": "Debrecen, Centerpálya",
     "admission": "valószínűleg ingyenes"
   },
   {
@@ -127,6 +87,36 @@
     "home": "DEAC JA",
     "away": "FEHA19",
     "venue": "Debrecen, 2. pálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U14 R441",
+    "competition": "U-14 C – Középszakasz-Torna-Kelet",
+    "day": "2027-01-16",
+    "start": null,
+    "home": "Debreceni Hoki Klub",
+    "away": "Sportországi Cápák",
+    "venue": "Debrecen, Centerpálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U14 R442",
+    "competition": "U-14 C – Középszakasz-Torna-Kelet",
+    "day": "2027-01-16",
+    "start": null,
+    "home": "Sportországi Cápák",
+    "away": "Bajai Harcsák",
+    "venue": "Debrecen, Centerpálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U14 R443",
+    "competition": "U-14 C – Középszakasz-Torna-Kelet",
+    "day": "2027-01-16",
+    "start": null,
+    "home": "Bajai Harcsák",
+    "away": "Debreceni Hoki Klub",
+    "venue": "Debrecen, Centerpálya",
     "admission": "valószínűleg ingyenes"
   },
   {
