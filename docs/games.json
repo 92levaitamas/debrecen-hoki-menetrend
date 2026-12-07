@@ -1,37 +1,27 @@
 [
   {
-    "code": "U14 226",
-    "competition": "U-14 A – Középszakasz-A1",
-    "day": "2026-12-05",
-    "start": "2026-12-05 12:20:00",
-    "home": "Debreceni Hoki Klub",
-    "away": "Vasas SC A",
+    "code": "U19 123",
+    "competition": "U-19 Bajnokság – U-19 B – Középszakasz",
+    "day": "2026-12-13",
+    "start": "2026-12-13 13:30:00",
+    "home": "DEAC JA",
+    "away": "Egerszegi Titánok",
     "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
   {
-    "code": "U12 223",
-    "competition": "U-12 A – Mérkőzés-2. forduló-Kelet",
-    "day": "2026-12-06",
-    "start": "2026-12-06 11:55:00",
-    "home": "Debreceni Hoki Klub",
-    "away": "HKB Vikings",
-    "venue": "Debrecen, Centerpálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
-    "code": "U19 123",
-    "competition": "U-19 B – Középszakasz-B1",
-    "day": "2026-12-13",
-    "start": null,
-    "home": "DEAC JA",
-    "away": "Egerszegi Titánok",
+    "code": "OBIVD 49",
+    "competition": "OB IV/D Bajnokság – Alapszakasz",
+    "day": "2026-12-18",
+    "start": "2026-12-18 20:55:00",
+    "home": "DJK SE",
+    "away": "Lizards",
     "venue": "Debrecen, Centerpálya",
     "admission": "valószínűleg ingyenes"
   },
   {
     "code": "U14 237",
-    "competition": "U-14 A – Középszakasz-A1",
+    "competition": "U-14 Bajnokság – U-14 A – Középszakasz",
     "day": "2026-12-19",
     "start": null,
     "home": "Debreceni Hoki Klub",
@@ -41,7 +31,7 @@
   },
   {
     "code": "U16 210",
-    "competition": "U-16 A – Középszakasz-A1",
+    "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
     "day": "2026-12-19",
     "start": null,
     "home": "DEAC JA",
@@ -50,8 +40,18 @@
     "admission": "valószínűleg ingyenes"
   },
   {
+    "code": "U12 254",
+    "competition": "U-12 Bajnokság – U-12 A – Mérkőzés",
+    "day": "2026-12-20",
+    "start": null,
+    "home": "Debreceni Hoki Klub",
+    "away": "Szombathelyi Pingvinek",
+    "venue": "Debrecen, 2. pálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
     "code": "U16 215",
-    "competition": "U-16 A – Középszakasz-A1",
+    "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
     "day": "2026-12-20",
     "start": null,
     "home": "DEAC JA",
@@ -60,12 +60,42 @@
     "admission": "valószínűleg ingyenes"
   },
   {
+    "code": "MK 12",
+    "competition": "Magyar Kupa – Kvalifikáció",
+    "day": "2026-12-22",
+    "start": "2026-12-22 18:30:00",
+    "home": "DEAC",
+    "away": "Budapest Jégkorong Akadémia HC",
+    "venue": "Debrecen, Centerpálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "EL 122",
+    "competition": "Erste Liga – Alapszakasz",
+    "day": "2026-12-26",
+    "start": "2026-12-26 18:30:00",
+    "home": "DEAC",
+    "away": "Budapest Jégkorong Akadémia HC",
+    "venue": "Debrecen, Centerpálya",
+    "admission": "fizetős"
+  },
+  {
     "code": "U14 248",
     "competition": "U-14 A – Középszakasz-A1",
     "day": "2027-01-09",
     "start": null,
     "home": "Debreceni Hoki Klub",
     "away": "MAC Budapest A",
+    "venue": "Debrecen, 2. pálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U12 267",
+    "competition": "U-12 A – Mérkőzés-3. forduló-Kelet",
+    "day": "2027-01-10",
+    "start": null,
+    "home": "Debreceni Hoki Klub",
+    "away": "DVTK Jegesmedvék",
     "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
@@ -86,6 +116,16 @@
     "start": null,
     "home": "DEAC JA",
     "away": "FEHA19",
+    "venue": "Debrecen, 2. pálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U12 260",
+    "competition": "U-12 A – Mérkőzés-3. forduló-Kelet",
+    "day": "2027-01-16",
+    "start": null,
+    "home": "Debreceni Hoki Klub",
+    "away": "HC Vojvodina",
     "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
@@ -137,6 +177,16 @@
     "home": "DEAC JA",
     "away": "Acélbikák Angels",
     "venue": "Debrecen, Centerpálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U12 274",
+    "competition": "U-12 A – Mérkőzés-3. forduló-Kelet",
+    "day": "2027-01-24",
+    "start": null,
+    "home": "Debreceni Hoki Klub",
+    "away": "Szigeti Bikák Pesterzsébet",
+    "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
   {
