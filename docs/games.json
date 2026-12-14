@@ -1,15 +1,5 @@
 [
   {
-    "code": "U19 123",
-    "competition": "U-19 Bajnokság – U-19 B – Középszakasz",
-    "day": "2026-12-13",
-    "start": "2026-12-13 13:30:00",
-    "home": "DEAC JA",
-    "away": "Egerszegi Titánok",
-    "venue": "Debrecen, 2. pálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
     "code": "OBIVD 49",
     "competition": "OB IV/D Bajnokság – Alapszakasz",
     "day": "2026-12-18",
@@ -20,22 +10,22 @@
     "admission": "valószínűleg ingyenes"
   },
   {
-    "code": "U14 237",
-    "competition": "U-14 Bajnokság – U-14 A – Középszakasz",
-    "day": "2026-12-19",
-    "start": null,
-    "home": "Debreceni Hoki Klub",
-    "away": "DVTK Jegesmedvék",
-    "venue": "Debrecen, 2. pálya",
-    "admission": "valószínűleg ingyenes"
-  },
-  {
     "code": "U16 210",
     "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
     "day": "2026-12-19",
-    "start": null,
+    "start": "2026-12-19 12:05:00",
     "home": "DEAC JA",
     "away": "Kárpáti Farkasok",
+    "venue": "Debrecen, Centerpálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U14 237",
+    "competition": "U-14 Bajnokság – U-14 A – Középszakasz",
+    "day": "2026-12-19",
+    "start": "2026-12-19 14:30:00",
+    "home": "Debreceni Hoki Klub",
+    "away": "DVTK Jegesmedvék",
     "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
@@ -43,7 +33,7 @@
     "code": "U12 254",
     "competition": "U-12 Bajnokság – U-12 A – Mérkőzés",
     "day": "2026-12-20",
-    "start": null,
+    "start": "2026-12-20 09:30:00",
     "home": "Debreceni Hoki Klub",
     "away": "Szombathelyi Pingvinek",
     "venue": "Debrecen, 2. pálya",
@@ -53,10 +43,10 @@
     "code": "U16 215",
     "competition": "U-16 Bajnokság – U-16 A – Középszakasz",
     "day": "2026-12-20",
-    "start": null,
+    "start": "2026-12-20 12:05:00",
     "home": "DEAC JA",
     "away": "MAC Budapest",
-    "venue": "Debrecen, 2. pálya",
+    "venue": "Debrecen, Centerpálya",
     "admission": "valószínűleg ingyenes"
   },
   {
@@ -196,6 +186,16 @@
     "start": null,
     "home": "Debreceni Hoki Klub",
     "away": "Ifj. Ocskay Gábor JA",
+    "venue": "Debrecen, 2. pálya",
+    "admission": "valószínűleg ingyenes"
+  },
+  {
+    "code": "U19 123",
+    "competition": "U-19 B – Középszakasz-B1",
+    "day": "2027-01-30",
+    "start": null,
+    "home": "DEAC JA",
+    "away": "Egerszegi Titánok",
     "venue": "Debrecen, 2. pálya",
     "admission": "valószínűleg ingyenes"
   },
